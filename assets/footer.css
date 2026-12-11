@@ -1,0 +1,24 @@
+.ib-footer{position:relative;z-index:1;text-align:center;padding:40px 24px 48px;border-top:1px solid rgba(255,255,255,.06);display:flex;flex-direction:column;align-items:center;gap:8px}
+.ib-footer__logo{height:40px;width:auto;margin-bottom:6px}
+.ib-footer__tag{font-weight:800;color:var(--text)}
+.ib-footer__mail{color:#f472b6;font-weight:700;text-decoration:none}
+.ib-footer__mail:hover{text-decoration:underline}
+.ib-footer__help{font-size:.85rem;color:var(--text-muted)}
+.ib-footer__links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:10px;font-size:.85rem}
+.ib-footer__links a{color:var(--text-muted);text-decoration:underline;text-underline-offset:3px}
+.ib-footer__links a:hover{color:var(--text)}
+.ib-footer__links span{color:var(--text-muted)}
+.ib-footer__copy{font-size:.78rem;color:var(--text-muted);margin-top:6px;opacity:.8}
+
+/* páginas de política */
+.legal{min-height:100vh;display:flex;flex-direction:column}
+.legal__top{display:flex;align-items:center;justify-content:space-between;padding:20px 32px;border-bottom:1px solid rgba(255,255,255,.06)}
+.legal__top a{color:var(--text-muted);font-weight:700;text-decoration:none;font-size:.9rem}
+.legal__main{flex:1;max-width:760px;margin:0 auto;padding:48px 24px 32px}
+.legal__main h1{font-size:clamp(1.8rem,4vw,2.4rem);font-weight:900;margin-bottom:6px}
+.legal__updated{color:var(--text-muted);font-size:.85rem;margin-bottom:28px}
+.legal__main h2{font-size:1.1rem;font-weight:800;margin:28px 0 10px}
+.legal__main p,.legal__main li{color:#d9cff2;line-height:1.7;font-size:.97rem}
+.legal__main ul{padding-left:20px;margin:8px 0;list-style:disc}
+.legal__main li{margin-bottom:4px}
+.legal__main a{color:#f472b6}
